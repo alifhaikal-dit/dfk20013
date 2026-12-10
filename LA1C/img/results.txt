@@ -1,0 +1,29 @@
+LA1C RESULTS — Plain HTML vs Bootstrap
+Name / class: MUHAMMAD ALIF HAIKAL BIN NOOR FAIZUL / DIT2D
+
+Part     | What changed with Bootstrap        | Classes that did it
+Buttons  | Plain button became rounded, coloured, with hover effect and neat padding. Looks like a real button, not a default browser button. | btn, btn-primary, btn-success, btn-danger, btn-lg
+Card     | Plain div became a nice box with shadow, rounded border and inner padding. Easy to make a profile box. | card, card-body, card-title, card-text, shadow
+Table    | Plain table looked hard and flat. With Bootstrap it has striped rows, neat borders, and hover effect when mouse passes over. | table, table-striped, table-bordered, table-hover
+Grid     | Plain divs stacked vertically only. With Bootstrap they split into 3 columns side by side, and auto-stack when the screen is small. | container, row, col, col-md-4, g-3
+Navbar   | Plain links were scattered up and down. With Bootstrap it became a neat top bar that can collapse into a menu on phone. | navbar, navbar-expand-lg, navbar-dark, bg-dark, navbar-toggler, collapse
+Alert    | Plain text only. With Bootstrap it became a coloured warning box that can be closed with an X button. | alert, alert-success, alert-warning, alert-dismissible, btn-close
+Modal    | Plain HTML has no popup. With Bootstrap a popup appears in the middle of the screen when the button is clicked, without writing JavaScript myself. | modal, modal-dialog, modal-content, modal-header, modal-body, data-bs-toggle, data-bs-target
+
+At phone width (375 px):
+- Plain blocks     : Everything stacked vertically, stuck to the edge, no spacing, hard to read, buttons were small.
+- Bootstrap blocks : Still neat, with padding, columns became 1 full-width column, navbar became a hamburger menu, card was full width but not stuck to the edge.
+
+Parts that needed Bootstrap JavaScript (bootstrap.bundle.min.js):
+- Navbar collapse / hamburger menu
+- Modal popup open / close
+- Alert dismiss / X button to close the alert
+- Without bootstrap.bundle.min.js, these 3 do not work, clicking does nothing.
+
+Which classes made the biggest difference, and why?
+- container, row, col - because they made the layout responsive. Without them, everything just stacks vertically.
+- btn + btn-primary - because they instantly turned a plain button into a nice button, no need to write CSS myself.
+- card - because it made it easy to create a content box that looks professional.
+
+One situation where Bootstrap might not be the best choice:
+- If I need a very custom / unique design, or a very light and fast website, because Bootstrap is a bit heavy. In that case, it is better to write my own CSS only.
