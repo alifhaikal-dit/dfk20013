@@ -1,0 +1,24 @@
+LA1C RESULTS — Plain HTML vs Bootstrap
+Name / class: MUHAMMAD ALIF HAIKAL BIN NOOR FAIZUL / DIT2D
+
+Part     | What changed with Bootstrap        | Classes that did it
+Buttons  | Buttons became bigger, coloured and neat. Got padding and rounded corners. | btn, btn-primary, btn-outline-secondary, btn-success
+Card     | Card became a real box, got border, shadow, and image fits nicely in the card. | card, shadow-sm, card-img-top, card-body, card-title, card-text, btn btn-primary
+Table    | Table got striped rows, hover turns dark, and can scroll on phone. | table, table-striped, table-hover, table-responsive
+Grid     | Became 4 boxes in one row on laptop, 2 on tablet, 1 on phone. All boxes same height. | row, g-3, col-12, col-md-6, col-lg-3, h-100, p-3, border, rounded-3, bg-body-tertiary
+Navbar   | Became neat, got colour, and can fold into hamburger menu on phone. | navbar, navbar-expand-lg, bg-light, navbar-toggler, collapse, nav-link
+Alert    | Became coloured notice, green / yellow, got border and icon. | alert, alert-success, alert-warning, btn-close
+Modal    | Became popup in the middle of screen, with dark background, can close it. | modal, modal-dialog, modal-content, modal-header, modal-body, modal-footer, data-bs-toggle
+
+At phone width (375 px):
+- Plain blocks     : All stacked down, buttons small, table goes out of screen, need to scroll left and right.
+- Bootstrap blocks : All fit in screen, grid becomes 1 box 1 row, table can scroll inside box, no need to scroll left and right.
+
+Parts that needed Bootstrap JavaScript (bootstrap.bundle.min.js):
+- Navbar toggler (hamburger), Modal (open / close popup), Alert dismiss (close alert). Without this JS file, click but nothing happens.
+
+Which classes made the biggest difference, and why?
+- Grid classes (row, col-12, col-md-6, col-lg-3) made the biggest difference because they made the website responsive. Without them, everything just stacks down. With them, layout changes by screen size. Then btn and card because they make the website look like a real website without writing a lot of CSS.
+
+One situation where Bootstrap might not be the best choice:
+- If want to make a website with a very unique design, because all Bootstrap websites look almost the same. And if the website is very small and simple, Bootstrap file is big and makes the website slow to load.
